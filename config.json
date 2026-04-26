@@ -1,0 +1,6 @@
+{
+    "input_file": "steve_jobs.txt",
+    "target_lang": "fr",
+    "max_sentences": 5,
+    "output": "screen"
+}
